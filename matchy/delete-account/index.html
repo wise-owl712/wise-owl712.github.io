@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matchy Account Deletion · Matchy 계정 삭제</title>
+<meta name="description" content="How to delete your Matchy account and data.">
+<link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --text: #15181e;
+    --muted: #5b6270;
+    --line: #e3e6eb;
+    --accent: #1f6feb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --text: #e8ebf0;
+      --muted: #9aa3b2;
+      --line: #262b35;
+      --accent: #5b9dff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
+  .brand { font-weight: 700; font-size: 17px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); text-decoration: none; }
+  .lang button {
+    background: none; border: 1px solid var(--line); color: var(--muted);
+    padding: 4px 10px; border-radius: 6px; font: inherit; font-size: 14px; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { color: var(--text); border-color: var(--text); }
+  main { padding: 40px 0 24px; }
+  h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.25; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .effective { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 22px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  .table { overflow-x: auto; margin: 0 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: none; }
+  th { font-weight: 600; white-space: nowrap; }
+  a { color: var(--accent); word-break: break-word; }
+  .note { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 0 0 24px; }
+  footer { color: var(--muted); font-size: 13px; padding: 20px 0 32px; border-top: 1px solid var(--line); }
+  [data-lang] { display: none; }
+  html[lang="en"] [data-lang="en"], html[lang="ko"] [data-lang="ko"] { display: revert; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../../"><span data-lang="en">Birch</span><span data-lang="ko">자작나무</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en">EN</button>
+      <button type="button" data-set="ko">한국어</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<article data-lang="ko">
+<h1>Matchy 계정 삭제 안내</h1>
+<p class="effective">Matchy 계정과 서버에 있는 정보를 지우는 방법이에요.</p>
+
+<h2>앱 안에서 바로 삭제하기</h2>
+<ol>
+  <li>앱 아래쪽(태블릿은 왼쪽)의 <b>프로필</b> 탭을 누릅니다.</li>
+  <li>맨 아래의 <b>계정 삭제</b>를 누르고 확인합니다.</li>
+  <li>바로 삭제되고 로그인 화면으로 돌아갑니다.</li>
+</ol>
+<p><b>Matchy Plus를 구독 중이면</b> 계정을 지워도 구독은 해지되지 않아요. 먼저 Google Play(Play 스토어 → 프로필 → 결제 및 정기 결제) 또는 App Store(설정 → 내 이름 → 구독)에서 해지해 주세요.</p>
+
+<h2>앱 없이 삭제 요청하기</h2>
+<p><a href="mailto:birch7123@gmail.com?subject=Matchy%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">birch7123@gmail.com</a>으로 아래 내용을 보내 주세요. 본인 확인 뒤 7일 안에 삭제하고 회신합니다.</p>
+<ul>
+  <li>제목: Matchy 계정 삭제 요청</li>
+  <li>로그인에 사용한 Google 또는 Apple 이메일 주소</li>
+  <li>인증한 휴대폰 번호(본인 확인용)</li>
+</ul>
+
+<h2>바로 삭제되는 정보</h2>
+<ul>
+  <li>로그인 계정(Google·Apple 계정 식별자, 이메일 주소)과 휴대폰 번호</li>
+  <li>프로필(이름, 생년월일, 성별, 사는 곳, 목적, 소개, 선택 항목)과 모든 사진, 인증 셀카</li>
+  <li>좋아요, 넘기기, 매칭, 검색 조건</li>
+  <li>모든 채팅과 보낸 사진(상대방 쪽에서도 사라집니다), 통화 기록</li>
+  <li>알림 토큰, 받은 경고, 이용 플랜과 구독 정보</li>
+</ul>
+
+<h2>정해진 기간 동안 남는 정보</h2>
+<ul>
+  <li><b>나에 대한 신고 기록</b>(신고 시점의 대화 사본과 신고된 사진 포함): 처리한 날부터 1년 동안 보관 뒤 삭제합니다. 다른 회원을 보호하기 위해서예요.</li>
+  <li><b>영구 정지된 경우</b> 복원할 수 없게 변환한 휴대폰 번호: 정지가 유지되는 동안 보관해 다시 가입하지 못하게 합니다.</li>
+  <li><b>문자 인증 요청 기록</b>(변환한 번호): 30일 뒤 삭제합니다.</li>
+  <li>서버의 백업 사본은 서비스 제공업체의 백업 주기에 따라 순차적으로 지워집니다. 결제 기록은 Google Play와 App Store가 각자의 정책에 따라 보관합니다.</li>
+</ul>
+<p>삭제는 되돌릴 수 없습니다. 자세한 내용은 <a href="../privacy/?lang=ko">개인정보처리방침</a>을 보세요.</p>
+</article>
+
+<article data-lang="en">
+<h1>Matchy Account and Data Deletion</h1>
+<p class="effective">How to delete your Matchy account and the data stored for it on our servers.</p>
+
+<h2>Delete in the app</h2>
+<ol>
+  <li>Open the <b>Profile</b> tab (at the bottom; on tablets, on the left).</li>
+  <li>Tap <b>Delete account</b> at the bottom and confirm.</li>
+  <li>It is deleted at once and you are back at the sign-in screen.</li>
+</ol>
+<p><b>If you subscribe to Matchy Plus,</b> deleting the account does not cancel it. Cancel it first in Google Play (Play Store → profile → Payments &amp; subscriptions) or the App Store (Settings → your name → Subscriptions).</p>
+
+<h2>Request deletion without the app</h2>
+<p>Email <a href="mailto:birch7123@gmail.com?subject=Matchy%20account%20deletion">birch7123@gmail.com</a> with the subject "Matchy account deletion", the Google or Apple email you signed in with, and your verified phone number (to confirm it's you). We delete it within 7 days and reply when it is done.</p>
+
+<h2>Deleted at once</h2>
+<ul>
+  <li>Your login (Google or Apple account identifier, email) and phone number</li>
+  <li>Your profile (name, birth date, gender, home, purpose, bio, optional details), all photos and your verification selfie</li>
+  <li>Likes, passes, matches and search filters</li>
+  <li>All chats and photos you sent (they disappear for the other person too) and call records</li>
+  <li>Push tokens, warnings, your plan and subscription record</li>
+</ul>
+
+<h2>Kept for a set time</h2>
+<ul>
+  <li><b>Reports about you</b> (with the chat copy and reported photos): kept for 1 year after we handle them, then deleted, to protect other members.</li>
+  <li><b>If you were banned,</b> a one-way hash of your phone number: kept while the ban lasts so you can't rejoin.</li>
+  <li><b>SMS request logs</b> (hashed numbers): deleted after 30 days.</li>
+  <li>Backup copies are removed on the provider's backup cycle. Payment records are kept by Google Play and the App Store under their own policies.</li>
+</ul>
+<p>Deletion cannot be undone. See the <a href="../privacy/?lang=en">privacy policy</a> for details.</p>
+</article>
+
+</main>
+
+<footer>
+  <div class="wrap"><span data-lang="en">© 2026 Birch. All rights reserved.</span><span data-lang="ko">© 2026 자작나무(Birch). All rights reserved.</span></div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var asked = null, saved = null;
+    try { asked = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    try { saved = localStorage.getItem("lang"); } catch (e) {}
+    var initial = asked === "ko" || asked === "en" ? asked
+      : saved || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en");
+    function setLang(lang) {
+      root.lang = lang;
+      document.querySelectorAll(".lang button").forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b.dataset.set === lang));
+      });
+      try { localStorage.setItem("lang", lang); } catch (e) {}
+    }
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.addEventListener("click", function () { setLang(b.dataset.set); });
+    });
+    setLang(initial);
+  })();
+</script>
+</body>
+</html>
