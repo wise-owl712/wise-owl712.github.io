@@ -95,7 +95,7 @@
 <div class="table"><table>
   <tr><th>항목</th><th>받는 곳</th><th>목적</th></tr>
   <tr><td>Google 또는 Apple 계정 식별자, 이메일 주소(Apple의 "이메일 가리기"를 고르면 중계 주소), 로그인 서비스가 주는 이름</td><td>Google·Apple 로그인</td><td>회원 식별, 로그인 유지, 문의와 삭제 요청 확인</td></tr>
-  <tr><td>휴대폰 번호</td><td>회원이 입력하고 문자 인증번호로 확인</td><td>한 사람 한 계정, 가입 국가와 최소 나이 확인, 정지된 사람의 재가입 방지. 다른 회원에게 보이지 않습니다</td></tr>
+  <tr><td>휴대폰 번호</td><td>회원이 입력하고 문자 인증번호로 확인(Google의 Firebase Authentication, 모든 나라)</td><td>한 사람 한 계정, 가입 국가와 최소 나이 확인, 정지된 사람의 재가입 방지. 다른 회원에게 보이지 않습니다</td></tr>
   <tr><td>이름(성 없이), 생년월일, 성별(여성·남성·논바이너리), 논바이너리 회원의 "검색에 표시될 곳"</td><td>회원이 입력</td><td>프로필 표시(생년월일은 나이로만 표시), 성인 확인, 추천과 검색. 성별과 생년월일은 가입 뒤 바꿀 수 없습니다</td></tr>
   <tr><td>만나고 싶은 상대(남성·여성·모두), 만남의 목적</td><td>회원이 선택</td><td>추천과 검색(서로 원하는 상대인 사람끼리만 보이게), 프로필 표시(목적)</td></tr>
   <tr><td>사는 나라, 지역과 시·군·구(예: 경기도 수원시)</td><td>회원이 목록에서 선택. 나라는 휴대폰의 통신망·유심 국가로 미리 골라 둡니다</td><td>프로필 표시, 추천과 검색. 동·도로명은 받지 않습니다</td></tr>
@@ -113,6 +113,7 @@
   <tr><td>알림 토큰(Firebase 클라우드 메시징)</td><td>앱 설치</td><td>좋아요, 매칭, 메시지, 전화 알림과 주간 알림. 알림에는 이름이나 메시지 내용을 넣지 않습니다</td></tr>
   <tr><td>휴대폰의 시간대(세계 표준시와의 시차, 예: +9시간), 주간 알림을 보낸 시각</td><td>앱을 열 때 자동으로</td><td>그 주에 앱을 열지 않은 회원에게만, 금요일 저녁 7시 무렵(회원의 현지 시각) 주간 알림을 한 번 보내기. 시간대만으로는 위치를 알 수 없습니다</td></tr>
   <tr><td>이용 플랜(가입일 기준 무료 기간, 광고로 받은 좋아요 수), Matchy Plus 구독 정보(스토어, 상품 ID, 구매 토큰 또는 거래 ID, 만료일, 자동 갱신 여부)</td><td>앱 이용, Google Play·App Store 결제</td><td>무료 기간과 좋아요 한도, 구독 확인, 환불·문의 대응. 카드 번호 같은 결제 수단 정보는 받지 않습니다</td></tr>
+  <tr><td>본인인증 결과: 생년월일, 성별, 연계정보(CI)를 복원할 수 없게 변환한 값 <b>(한국 회원 대상, 준비 중)</b></td><td>NHN KCP 휴대폰 본인인증을 마친 경우. 아직 시작하지 않았으며, 시작하기 전에 이 방침과 앱에서 알립니다</td><td>만 19세 이상 확인, 한 사람 한 계정. 본인인증을 마치면 직접 입력한 생년월일과 성별을 본인인증 결과로 바꿉니다. 이름과 원래 CI는 보관하지 않습니다</td></tr>
   <tr><td>문자 인증 요청 기록(복원할 수 없게 변환한 휴대폰 번호, 국가, 시각)</td><td>앱 이용</td><td>인증 문자 남용 방지(하루 횟수 제한)</td></tr>
 </table></div>
 <p><b>민감정보(종교):</b> 종교는 「개인정보 보호법」의 민감정보이자 GDPR·영국 GDPR의 특별 범주 정보입니다. 회원이 종교를 고르고 그 옆의 동의 칸에 체크한 경우에만 별도 동의로 보고 저장하며, 동의 없이는 서버가 저장을 거부합니다. 고르지 않거나 "밝히고 싶지 않아요"를 골라도 앱 이용에 아무 제한이 없습니다. 프로필 탭 → "프로필 수정" → "종교 지우기"로 언제든 지울 수 있고, 지우면 동의도 철회되어 바로 파기됩니다. 종교는 프로필 표시와 종교 검색 필터(종교를 공개한 회원만 찾아짐)에만 쓰며, 운영자는 이를 따로 분석하거나 광고·다른 목적에 쓰지 않습니다.</p>
@@ -146,9 +147,9 @@
 <div class="table"><table>
   <tr><th>업체</th><th>맡기는 일</th><th>처리 위치</th></tr>
   <tr><td>Supabase, Inc. (미국)</td><td>회원 정보, 사진, 채팅, 신고 기록의 보관과 실시간 전달, 통화 연결 신호</td><td>대한민국 서울 리전 서버. 운영·장애 대응 과정에서 업체가 미국 등에서 접근할 수 있습니다</td></tr>
-  <tr><td>Google LLC (미국)</td><td>Google 로그인, 알림 전달(Firebase 클라우드 메시징), 광고(Google AdMob), Google Play 결제</td><td>Google의 전 세계 서버</td></tr>
+  <tr><td>Google LLC (미국)</td><td>Google 로그인, 휴대폰 번호 인증(Firebase Authentication: 휴대폰 번호로 인증번호 문자 발송과 확인, 모든 나라), 알림 전달(Firebase 클라우드 메시징), 광고(Google AdMob), Google Play 결제</td><td>Google의 전 세계 서버</td></tr>
   <tr><td>Apple Inc. (미국)</td><td>Apple 로그인, iPhone 알림 전달, App Store 결제</td><td>Apple의 전 세계 서버</td></tr>
-  <tr><td>Twilio Inc. (미국)</td><td>인증 문자 발송(휴대폰 번호와 인증번호)</td><td>미국 등 Twilio의 서버</td></tr>
+  <tr><td>NHN KCP (대한민국) <b>— 한국 회원 대상, 준비 중</b></td><td>휴대폰 본인인증(이름, 생년월일, 성별, 휴대폰 번호, 통신사). 아직 쓰지 않으며, 시작하기 전에 알립니다</td><td>대한민국</td></tr>
   <tr><td>Cloudflare, Inc. (미국)</td><td>휴대폰끼리 바로 연결되지 않을 때 통화를 중계(암호화된 음성·영상과 IP 주소. 내용은 저장하지 않습니다)</td><td>통화하는 사람과 가까운 Cloudflare 서버</td></tr>
 </table></div>
 <p>정보는 회원이 가입하거나 앱을 이용할 때 암호화된 통신(HTTPS, 통화는 DTLS-SRTP)으로 전송되며, 보유 기간은 4장과 같습니다. 유럽·영국 회원의 정보는 적정성 결정을 받은 대한민국의 서버에 보관되며, 미국 업체로의 이전은 표준계약조항 등 법이 정한 보호 조치에 따릅니다. 국외 이전을 원하지 않으면 가입하지 않거나 계정을 삭제하면 됩니다. 다만 이 업체들 없이는 앱을 제공할 수 없습니다.</p>
@@ -219,6 +220,7 @@
 <h2>14. 방침의 변경</h2>
 <p>이 방침이 바뀌면 시행 7일 전에(이용자에게 불리한 중요한 변경은 30일 전에) 이 페이지와 앱에서 알립니다.</p>
 <ul>
+  <li>2026년 12월 6일 개정: 휴대폰 번호 인증을 모든 나라에서 Google의 Firebase Authentication으로 하도록 변경(Twilio 삭제), 한국 회원 본인인증(NHN KCP, 준비 중) 안내 추가</li>
   <li>2026년 12월 6일 개정: 선택 항목으로 휴대폰의 대략적인 위치(약 1km 단위) 추가, 거리 검색과 "내 거리 표시", 주간 알림의 앱 내 설정 삭제(휴대폰 알림 설정으로 관리)</li>
   <li>2026년 12월 6일 개정: 계정 삭제를 요청하면 30일 동안 복구할 수 있게 보관한 뒤 삭제하도록 변경, 프로필 일시 정지 추가</li>
   <li>2026년 12월 6일 개정: "연락처의 지인에게 숨기기"를 "아는 사람 피하기"로 바꿈. 이제 어느 한쪽 연락처에만 있어도 서로 보이지 않고 나중에 가입한 사람도 피하며, 이를 위해 연락처 번호를 복원할 수 없게 변환한 값으로 보관(끄거나 계정을 삭제하면 바로 삭제)</li>
@@ -248,7 +250,7 @@
 <h2>What we process and why</h2>
 <ul>
   <li><b>Google or Apple account identifier, email</b> (Apple's relay address if you choose "Hide My Email") and the name the sign-in service gives: identifying you, keeping you signed in, handling support and deletion requests.</li>
-  <li><b>Phone number</b>, confirmed with an SMS code: one account per person, your sign-up country and minimum age, keeping banned people from rejoining. Never shown to other members.</li>
+  <li><b>Phone number</b>, confirmed with an SMS code sent through Google's Firebase Authentication (in every country): one account per person, your sign-up country and minimum age, keeping banned people from rejoining. Never shown to other members.</li>
   <li><b>First name, birth date, gender</b> (woman, man or nonbinary) and, for nonbinary members, where you appear in searches: your profile (the birth date is shown only as your age), the age check, picks and search. Gender and birth date can't be changed after sign-up.</li>
   <li><b>Who you're looking for and your main purpose</b>: picks and search (two people see each other only if each is looking for someone like the other); the purpose shows on your profile.</li>
   <li><b>Country, region and city or district</b> (for example Suwon, Gyeonggi-do), chosen from a list; the country is preset from your phone's network or SIM country: your profile, picks and search. We never ask for a street or neighbourhood.</li>
@@ -266,6 +268,7 @@
   <li><b>Push token</b> (Firebase Cloud Messaging): notifications for likes, matches, messages and calls, and the weekly reminder. Notifications never include names or message text.</li>
   <li><b>Your phone's time zone</b> (the offset from UTC, for example +9 hours, sent when you open the app) and when the weekly reminder was last sent: one reminder around 7pm on Friday in your local time, only if you haven't opened the app that week. A time zone alone doesn't reveal where you are.</li>
   <li><b>Plan and Matchy Plus subscription</b> (free period from your sign-up date, likes earned from ads; store, product ID, purchase token or transaction ID, expiry, auto-renew): likes limits, checking your subscription, refunds and support. We never receive card or other payment details.</li>
+  <li><b>Identity check result (for Korean users, coming soon):</b> birth date, gender and a one-way hash of the Korean connecting information (CI), only if you complete the NHN KCP phone identity check. It hasn't started yet, and we'll announce it here and in the app first. Used to confirm you're 19 or older and to keep one account per person; it replaces the birth date and gender you typed in. Your name and the raw CI are not kept.</li>
   <li><b>SMS request log</b> (hashed phone number, country, time): preventing SMS abuse (daily limits).</li>
   <li><b>Religion (sensitive data):</b> religion is special category data under the GDPR and UK GDPR and sensitive information under Korea's Personal Information Protection Act. We save it only when you pick it and tick the consent box next to it (separate, explicit consent); without that, the server refuses to store it. Not sharing it, or choosing "Prefer not to say", limits nothing in the app. Remove it any time in Profile → "Edit profile" → "Remove my religion"; that withdraws your consent and deletes it at once. It is used only on your profile and for the religion filter, never analysed, never used for ads or anything else.</li>
   <li><b>Possibly sensitive data:</b> your gender and who you're looking for may reveal your sexual orientation. They are used only for picks and search, and we never analyse them or use them for anything else.</li>
@@ -296,9 +299,9 @@
 <h2>Processors and international transfers</h2>
 <ul>
   <li><b>Supabase, Inc.</b> (USA): stores and relays member data, photos, chats and reports, and call signaling, on servers in Seoul, Republic of Korea (the provider may access it from abroad for operations).</li>
-  <li><b>Google LLC</b> (USA): Google sign-in, notifications (Firebase Cloud Messaging), ads (Google AdMob) and Google Play payments.</li>
+  <li><b>Google LLC</b> (USA): Google sign-in, phone number verification (Firebase Authentication: sending and checking the SMS code for your phone number, in every country), notifications (Firebase Cloud Messaging), ads (Google AdMob) and Google Play payments.</li>
   <li><b>Apple Inc.</b> (USA): Sign in with Apple, iPhone notifications and App Store payments.</li>
-  <li><b>Twilio Inc.</b> (USA): sending verification texts (your phone number and the code).</li>
+  <li><b>NHN KCP</b> (Republic of Korea), <b>for Korean users, coming soon</b>: phone identity check (name, birth date, gender, phone number, carrier). Not used yet; we'll announce it before it starts.</li>
   <li><b>Cloudflare, Inc.</b> (USA): relaying calls when two phones can't connect directly (encrypted audio and video and IP addresses; nothing is stored).</li>
 </ul>
 <p>Data is sent encrypted (HTTPS; calls use DTLS-SRTP) and kept as described under Retention. For members in the EEA and the UK, data is stored in the Republic of Korea, which has an EU adequacy decision; transfers to US providers rely on Standard Contractual Clauses or other safeguards the law provides.</p>
@@ -348,6 +351,7 @@
 <h2>Changes</h2>
 <p>We announce changes on this page and in the app 7 days before they take effect (30 days for important changes against your interest).</p>
 <ul>
+  <li>Updated December 6, 2026: phone numbers are now verified through Google's Firebase Authentication in every country (Twilio removed); the identity check for Korean users (NHN KCP, coming soon) described</li>
   <li>Updated December 6, 2026: your phone's approximate location (about 1 km, optional) added, with the distance filter and "Show my distance"; the in-app weekly reminder switch removed (use your phone's notification settings)</li>
   <li>Updated December 6, 2026: a deleted account is now kept for 30 days so it can be restored, then deleted; pausing a profile added</li>
   <li>Updated December 6, 2026: "Hide me from my contacts" became "Avoid people I know". It now works both ways (it's enough for one of you to have the other saved) and also covers people who join later; for this, contact numbers are kept as one-way hashes (deleted at once when you turn it off or delete your account)</li>
