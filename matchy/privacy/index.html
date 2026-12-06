@@ -88,7 +88,7 @@
   <li>서로 좋아요를 누른 회원끼리만 채팅과 음성·영상 통화를 할 수 있습니다. <b>통화 내용은 녹음하거나 저장하지 않습니다.</b></li>
   <li>회원을 보호하기 위해 다른 회원이 보이는 화면에서는 스크린샷과 화면 녹화를 막거나 자제를 안내합니다.</li>
   <li>광고는 Google AdMob이 제공합니다. 운영자는 개인정보를 팔지 않습니다.</li>
-  <li>앱 안에서 언제든 계정과 정보를 바로 삭제할 수 있습니다(<a href="../delete-account/?lang=ko">계정 삭제 안내</a>).</li>
+  <li>앱 안에서 언제든 계정 삭제를 요청할 수 있고, 30일 뒤 계정과 정보가 삭제됩니다(<a href="../delete-account/?lang=ko">계정 삭제 안내</a>).</li>
 </ul>
 
 <h2>2. 처리하는 개인정보와 목적</h2>
@@ -107,7 +107,7 @@
   <tr><td>좋아요, 넘기기, 보낸 좋아요 취소, 매칭, 홈에 보여 준 회원 기록(30일 뒤 삭제), 하루 좋아요 수, 마지막 접속 시각</td><td>앱 이용</td><td>매칭, 홈 추천 순서(새 회원과 덜 보인 회원을 섞어 보여 주기), 하루 한도 적용, 온라인 표시(다른 회원에게는 온라인 여부만 보입니다)</td></tr>
   <tr><td>채팅 메시지(글, 사진), 읽음 표시, 보낸 사람이 지운 메시지의 원본</td><td>회원이 보냄</td><td>대화 제공. 지운 메시지의 원본은 신고 확인에만 쓰이고 누구도 열어 볼 수 없습니다</td></tr>
   <tr><td>통화 기록(음성·영상, 시작·종료 시각, 통화 시간, 결과)과 통화 연결 정보</td><td>앱 이용</td><td>통화 연결과 채팅 안 통화 기록 표시. 통화 내용은 녹음·저장하지 않습니다</td></tr>
-  <tr><td>연락처의 휴대폰 번호(복원할 수 없게 변환한 값)</td><td>"연락처의 지인에게 숨기기"를 켜고 연락처 접근을 허락한 경우</td><td>서로 연락처에 있는 사람끼리 보이지 않게 하기. 변환한 값은 한 번 비교한 뒤 저장하지 않고, 숨길 회원 목록만 남깁니다</td></tr>
+  <tr><td>연락처의 휴대폰 번호(복원할 수 없게 변환한 값)</td><td>"아는 사람 피하기"를 켜고 연락처 접근을 허락한 경우</td><td>연락처에 있는 사람과 서로 보이지 않게 하기(어느 한쪽 연락처에만 있어도, 나중에 가입한 사람도 포함). 연락처 목록과 원래 번호는 휴대폰 밖으로 나가지 않고, 변환한 값만 서버에 보관해 이 목적에만 씁니다. 다른 회원에게는 보이지 않으며, 앱을 열 때마다 휴대폰 연락처에 맞춰 새로 바꿉니다</td></tr>
   <tr><td>신고(사유, 메모, 신고 시점의 대화 사본 최근 200개, 지운 메시지 포함), 경고, 정지 기록</td><td>회원의 신고와 운영자의 조치</td><td>회원 보호, 신고 검토, 경고·정지·이용 제한</td></tr>
   <tr><td>알림 토큰(Firebase 클라우드 메시징)</td><td>앱 설치</td><td>좋아요, 매칭, 메시지, 전화 알림과 주간 알림. 알림에는 이름이나 메시지 내용을 넣지 않습니다</td></tr>
   <tr><td>휴대폰의 시간대(세계 표준시와의 시차, 예: +9시간), 주간 알림 켜짐·꺼짐, 주간 알림을 보낸 시각</td><td>앱을 열 때 자동으로(시간대), 회원이 설정(켜짐·꺼짐)</td><td>그 주에 앱을 열지 않은 회원에게만, 금요일 저녁 7시 무렵(회원의 현지 시각) 주간 알림을 한 번 보내기. 시간대만으로는 위치를 알 수 없습니다</td></tr>
@@ -125,7 +125,8 @@
 
 <h2>4. 보유 기간과 파기</h2>
 <ul>
-  <li><b>계정 정보</b>(프로필, 사진, 셀카, 좋아요, 채팅, 알림 토큰, 구독 정보)는 계정을 삭제할 때까지 보관하고, 삭제하면 바로 파기합니다. 진행 중인 채팅은 상대와 나 모두에게서 사라집니다.</li>
+  <li><b>계정 정보</b>(프로필, 사진, 셀카, 좋아요, 채팅, 알림 토큰, 구독 정보)는 계정을 삭제할 때까지 보관합니다. 계정 삭제를 요청하면 바로 다른 회원에게 보이지 않게 하고, 30일 동안(그 안에 다시 로그인하면 복구할 수 있도록) 보관한 뒤 파기합니다. 진행 중인 채팅은 상대와 나 모두에게서 사라집니다.</li>
+  <li><b>연락처 번호</b>(복원할 수 없게 변환한 값)는 "아는 사람 피하기"가 켜져 있는 동안만 보관하고, 이 기능을 끄면 바로, 계정을 삭제하면 계정과 함께 지웁니다.</li>
   <li><b>나간 채팅의 메시지</b>(사진과 지운 메시지의 원본 포함)는 둘 중 한 사람이 채팅방을 나간 날부터 <b>90일</b> 동안 신고 확인을 위해 보관한 뒤 지웁니다. 채팅방을 나간 두 사람이 다시 매칭되지 않도록 둘 사이에 채팅이 있었다는 사실은 남습니다.</li>
   <li><b>신고 기록</b>(신고 시점의 대화 사본과 신고된 사진 포함)은 운영자가 처리한 날부터 <b>1년</b> 동안 보관한 뒤 지웁니다. 신고된 사람이 계정을 지워도 이 기간 동안은 남습니다.</li>
   <li><b>이용 제한:</b> 영구 정지된 사람의 휴대폰 번호는 복원할 수 없게 변환한 값으로 정지가 유지되는 동안 보관해 다시 가입하지 못하게 합니다. 최소 나이가 되지 않아 가입하지 못한 번호도 같은 방식으로 그 나이가 될 때까지 보관합니다.</li>
@@ -153,10 +154,11 @@
 <h2>7. 이용자의 권리와 행사 방법</h2>
 <p>이용자는 언제든 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다.</p>
 <ul>
-  <li><b>프로필 고치기:</b> 프로필 탭 → "프로필 수정"(사진, 이름, 만나고 싶은 상대, 목적, 사는 곳, 소개, 직업·MBTI·별자리·혈액형·관심사·종교, 연락처의 지인에게 숨기기). 성별과 생년월일은 바꿀 수 없습니다.</li>
+  <li><b>프로필 고치기:</b> 프로필 탭 → "프로필 수정"(사진, 이름, 만나고 싶은 상대, 목적, 사는 곳, 소개, 직업·MBTI·별자리·혈액형·관심사·종교, 아는 사람 피하기). 성별과 생년월일은 바꿀 수 없습니다.</li>
   <li><b>종교 동의 철회:</b> 프로필 탭 → "프로필 수정" → "종교 지우기" 후 저장. 바로 지워집니다.</li>
-  <li><b>계정 삭제:</b> 프로필 탭 → "계정 삭제"를 누르면 바로 삭제됩니다(<a href="../delete-account/?lang=ko">계정 삭제 안내</a>). Matchy Plus 구독은 계정 삭제로 해지되지 않으니 Google Play 또는 App Store에서 먼저 해지해 주세요.</li>
-  <li><b>연락처:</b> "연락처의 지인에게 숨기기"를 끄거나 휴대폰 설정에서 연락처 권한을 거두면 됩니다.</li>
+  <li><b>프로필 일시 정지:</b> 프로필 탭 → 설정 → "프로필 일시 정지"를 켜면 다른 회원에게 보이지 않고, 정보와 채팅은 그대로 남습니다.</li>
+  <li><b>계정 삭제:</b> 프로필 탭 → "계정 삭제"에서 '삭제'를 입력해 확인하면 바로 다른 회원에게 보이지 않고, 30일 안에 다시 로그인하지 않으면 영구 삭제됩니다(<a href="../delete-account/?lang=ko">계정 삭제 안내</a>). Matchy Plus 구독은 계정 삭제로 해지되지 않으니 Google Play 또는 App Store에서 먼저 해지해 주세요.</li>
+  <li><b>연락처:</b> "아는 사람 피하기"를 끄면 서버에 보관한 연락처 번호(변환한 값)를 바로 지웁니다. 휴대폰 설정에서 연락처 권한을 거두면 더는 새로 보내지 않습니다.</li>
   <li><b>알림:</b> 휴대폰 설정에서 Matchy 알림(메시지, 좋아요와 매칭, 주간 알림)을 끌 수 있습니다. 주간 알림은 프로필 탭 → 설정 → "주간 알림"에서도 끌 수 있습니다.</li>
   <li><b>광고:</b> 9장을 보세요.</li>
   <li><b>그 밖의 요청, 정보 사본 요청, 앱 없이 삭제 요청:</b> 아래 문의 이메일로 보내 주시면 본인 확인 뒤 지체 없이(7일 안에, 늦어도 법정 기한 안에) 처리하고 결과를 알려 드립니다.</li>
@@ -214,6 +216,8 @@
 <h2>14. 방침의 변경</h2>
 <p>이 방침이 바뀌면 시행 7일 전에(이용자에게 불리한 중요한 변경은 30일 전에) 이 페이지와 앱에서 알립니다.</p>
 <ul>
+  <li>2026년 12월 6일 개정: 계정 삭제를 요청하면 30일 동안 복구할 수 있게 보관한 뒤 삭제하도록 변경, 프로필 일시 정지 추가</li>
+  <li>2026년 12월 6일 개정: "연락처의 지인에게 숨기기"를 "아는 사람 피하기"로 바꿈. 이제 어느 한쪽 연락처에만 있어도 서로 보이지 않고 나중에 가입한 사람도 피하며, 이를 위해 연락처 번호를 복원할 수 없게 변환한 값으로 보관(끄거나 계정을 삭제하면 바로 삭제)</li>
   <li>2026년 12월 6일 개정: 선택 항목에 직업, 관심사, 종교(민감정보, 별도 동의) 추가, 직업·종교 검색 필터, 생일로 별자리 미리 선택, 프로필 사진 얼굴 확인(휴대폰 안에서 처리), 셀카 인증을 선택 사항으로 변경, 홈을 조건에 맞는 모든 회원으로 바꾸고 홈에 보여 준 회원 기록 추가, 주간 알림과 이를 위한 휴대폰 시간대 저장</li>
   <li>시행일: 2026년 12월 6일 (처음 만듦)</li>
 </ul>
@@ -234,7 +238,7 @@
   <li>Chat and voice or video calls open only after both people like each other. <b>Calls are never recorded or stored.</b></li>
   <li>To protect members, screens that show other members block or discourage screenshots and screen recording.</li>
   <li>Ads are served by Google AdMob. We never sell personal data.</li>
-  <li>You can delete your account and data in the app at any time (<a href="../delete-account/?lang=en">account deletion</a>).</li>
+  <li>You can ask to delete your account in the app at any time; it and your data are deleted 30 days later (<a href="../delete-account/?lang=en">account deletion</a>).</li>
 </ul>
 
 <h2>What we process and why</h2>
@@ -252,7 +256,7 @@
   <li><b>Likes, passes, cancelled likes, matches, who was shown to you on Home</b> (deleted after 30 days), <b>likes used today, last active time</b>: matching, the order of Home (mixing in new and less-seen members), daily limits and online status (others see only whether you're online).</li>
   <li><b>Chat messages</b> (text and photos), read checks, and the original of a message its sender deleted: the conversation. The original of a deleted message is used only to check reports; nobody can open it.</li>
   <li><b>Call records</b> (voice or video, start and end time, length, outcome) and call connection data: connecting calls and showing call lines in the chat. Call audio and video are never recorded or stored.</li>
-  <li><b>Phone numbers from your contacts, as one-way hashes</b>, only if you turn on "Hide me from my contacts" and allow contacts access: so people saved in each other's contacts don't see each other. The hashes are compared once and not stored; only the list of members to hide is kept.</li>
+  <li><b>Phone numbers from your contacts, as one-way hashes</b>, only if you turn on "Avoid people I know" and allow contacts access: so you and the people in your contacts don't see each other (even if only one of you has the other saved, and including people who join later). Your contact list and the raw numbers never leave your phone; only the hashes are kept on our server, used for nothing else and never shown to other members. They are replaced with your phone's current contacts each time you open the app.</li>
   <li><b>Reports</b> (reason, note and a copy of the last 200 messages of the chat at report time, deleted ones included), <b>warnings and suspensions</b>: keeping members safe and reviewing reports.</li>
   <li><b>Push token</b> (Firebase Cloud Messaging): notifications for likes, matches, messages and calls, and the weekly reminder. Notifications never include names or message text.</li>
   <li><b>Your phone's time zone</b> (the offset from UTC, for example +9 hours, sent when you open the app), whether the weekly reminder is on, and when it was last sent: one reminder around 7pm on Friday in your local time, only if you haven't opened the app that week. A time zone alone doesn't reveal where you are.</li>
@@ -270,7 +274,8 @@
 
 <h2>Retention</h2>
 <ul>
-  <li><b>Account data</b> (profile, photos, selfie, likes, chats, push tokens, subscription record) is kept until you delete your account and is deleted immediately when you do. Your chats disappear for the other person too.</li>
+  <li><b>Account data</b> (profile, photos, selfie, likes, chats, push tokens, subscription record) is kept until you delete your account. When you ask to delete it, you are hidden from other members at once, and the data is kept for 30 days (so you can restore it by signing in again) and then deleted. Your chats disappear for the other person too.</li>
+  <li><b>Contact hashes</b> are kept only while "Avoid people I know" is on, and are deleted at once when you turn it off, or together with your account when it is deleted.</li>
   <li><b>Messages in a chat that was left</b> (photos and deleted-message originals included) are kept for <b>90 days</b> from the day either person left, so reports can still be checked, then deleted. The fact that the two had a chat stays, so they can't match again.</li>
   <li><b>Reports</b> (with the chat copy and reported photos) are kept for <b>1 year</b> after we handle them, even if the reported person deletes their account.</li>
   <li><b>Bans:</b> a banned person's phone number is kept as a one-way hash for as long as the ban lasts, so they can't rejoin. A number that was under the minimum age at sign-up is kept the same way until it reaches that age.</li>
@@ -307,10 +312,11 @@
 <h2>Your rights</h2>
 <p>You can access, correct, delete or stop the processing of your data.</p>
 <ul>
-  <li>Edit your profile: Profile → "Edit profile" (photos, name, who you're looking for, purpose, home, bio, job, MBTI, star sign, blood type, interests, religion, hide from contacts). Gender and birth date can't be changed.</li>
+  <li>Edit your profile: Profile → "Edit profile" (photos, name, who you're looking for, purpose, home, bio, job, MBTI, star sign, blood type, interests, religion, avoid people I know). Gender and birth date can't be changed.</li>
   <li>Withdraw consent for religion: Profile → "Edit profile" → "Remove my religion", then Save. It is deleted at once.</li>
-  <li>Delete your account: Profile → "Delete account"; it is deleted at once (<a href="../delete-account/?lang=en">account deletion</a>). Deleting the account does not cancel a Matchy Plus subscription: cancel it in Google Play or the App Store first.</li>
-  <li>Contacts: turn off "Hide me from my contacts" or remove the contacts permission in your phone's settings.</li>
+  <li>Pause your profile: Profile → Settings → "Pause my profile" hides you from other members and keeps your data and chats.</li>
+  <li>Delete your account: Profile → "Delete account", then type DELETE to confirm. You are hidden at once, and the account is deleted for good unless you sign in again within 30 days (<a href="../delete-account/?lang=en">account deletion</a>). Deleting the account does not cancel a Matchy Plus subscription: cancel it in Google Play or the App Store first.</li>
+  <li>Contacts: turning off "Avoid people I know" deletes the stored contact hashes at once. Removing the contacts permission in your phone's settings stops new ones being sent.</li>
   <li>Notifications: turn Matchy's notifications (Messages, Likes and matches, Weekly reminder) off in your phone's settings. The weekly reminder can also be turned off in Profile → Settings → "Weekly reminder".</li>
   <li>Other requests, a copy of your data, or deletion without the app: email us; we verify it's you and act without delay (within 7 days, and always within the legal deadline).</li>
 </ul>
@@ -335,6 +341,8 @@
 <h2>Changes</h2>
 <p>We announce changes on this page and in the app 7 days before they take effect (30 days for important changes against your interest).</p>
 <ul>
+  <li>Updated December 6, 2026: a deleted account is now kept for 30 days so it can be restored, then deleted; pausing a profile added</li>
+  <li>Updated December 6, 2026: "Hide me from my contacts" became "Avoid people I know". It now works both ways (it's enough for one of you to have the other saved) and also covers people who join later; for this, contact numbers are kept as one-way hashes (deleted at once when you turn it off or delete your account)</li>
   <li>Updated December 6, 2026: job, interests and religion (sensitive, separate consent) added to optional details, job and religion filters in Search, the star sign pre-selected from the birthday, an on-phone face check for profile photos, the verification selfie made optional, Home showing every member who fits your preferences (with a record of who was shown), and the weekly reminder with your phone's time zone</li>
   <li>Effective: December 6, 2026 (first version)</li>
 </ul>
