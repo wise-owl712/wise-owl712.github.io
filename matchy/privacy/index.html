@@ -106,18 +106,20 @@
   <tr><td>셀카(인증용, 선택)</td><td>회원이 원할 때 앱 안에서 앞면 카메라로 그 자리에서 촬영</td><td>파란 인증 배지를 위해 본인 사진인지 확인. 운영자만 보고 프로필 사진과 눈으로 비교하며, 얼굴 인식이나 생체 정보 추출은 하지 않습니다. 셀카가 없어도 가입, 좋아요, 채팅에 제한이 없습니다</td></tr>
   <tr><td>검색 조건(나이, 지역, 다른 나라)과 앱 언어</td><td>회원이 설정</td><td>추천과 검색. 그 검색에만 쓰는 화면 필터(이름, 목적, 성별, 온라인, 종교)는 저장하지 않습니다</td></tr>
   <tr><td>좋아요, 넘기기, 보낸 좋아요 취소, 매칭, 홈에 보여 준 회원 기록(30일 뒤 삭제), 하루 좋아요 수, 마지막 접속 시각</td><td>앱 이용</td><td>매칭, 홈 추천 순서(새 회원과 덜 보인 회원을 섞어 보여 주기), 하루 한도 적용, 온라인 표시(다른 회원에게는 온라인 여부만 보입니다)</td></tr>
+  <tr><td>앱을 이용한 날짜(한국 시간 기준, 하루 단위)</td><td>앱을 열 때 자동으로</td><td>서비스 개선을 위한 통계(활동 회원 수, 가입 후 다시 찾는 비율). 개인별로 보지 않고 집계로만 봅니다</td></tr>
   <tr><td>채팅 메시지(글, 사진), 읽음 표시, 보낸 사람이 지운 메시지의 원본</td><td>회원이 보냄</td><td>대화 제공. 지운 메시지의 원본은 신고 확인에만 쓰이고 누구도 열어 볼 수 없습니다</td></tr>
   <tr><td>통화 기록(음성·영상, 시작·종료 시각, 통화 시간, 결과)과 통화 연결 정보</td><td>앱 이용</td><td>통화 연결과 채팅 안 통화 기록 표시. 통화 내용은 녹음·저장하지 않습니다</td></tr>
   <tr><td>연락처의 휴대폰 번호(복원할 수 없게 변환한 값)</td><td>"아는 사람 피하기"를 켜고 연락처 접근을 허락한 경우</td><td>연락처에 있는 사람과 서로 보이지 않게 하기(어느 한쪽 연락처에만 있어도, 나중에 가입한 사람도 포함). 연락처 목록과 원래 번호는 휴대폰 밖으로 나가지 않고, 변환한 값만 서버에 보관해 이 목적에만 씁니다. 다른 회원에게는 보이지 않으며, 앱을 열 때마다 휴대폰 연락처에 맞춰 새로 바꿉니다</td></tr>
   <tr><td>신고(사유, 메모, 신고 시점의 대화 사본 최근 200개, 지운 메시지 포함), 경고, 정지 기록</td><td>회원의 신고와 운영자의 조치</td><td>회원 보호, 신고 검토, 경고·정지·이용 제한</td></tr>
   <tr><td>알림 토큰(Firebase 클라우드 메시징)</td><td>앱 설치</td><td>좋아요, 매칭, 메시지, 전화 알림과 주간 알림. 알림에는 이름이나 메시지 내용을 넣지 않습니다</td></tr>
   <tr><td>휴대폰의 시간대(세계 표준시와의 시차, 예: +9시간), 주간 알림을 보낸 시각</td><td>앱을 열 때 자동으로</td><td>그 주에 앱을 열지 않은 회원에게만, 금요일 저녁 7시 무렵(회원의 현지 시각) 주간 알림을 한 번 보내기. 시간대만으로는 위치를 알 수 없습니다</td></tr>
-  <tr><td>이용 플랜(광고로 받은 좋아요 수, 광고를 보고 "받은 관심"을 연 날짜), 글린트 프리미엄 구독 정보(스토어, 상품 ID, 구매 토큰 또는 거래 ID, 만료일, 자동 갱신 여부, 구독 상태)</td><td>앱 이용, Google Play 결제</td><td>좋아요 한도와 "받은 관심" 열람, 구독 확인, 환불·문의 대응. 카드 번호 같은 결제 수단 정보는 받지 않습니다</td></tr>
+  <tr><td>이용 플랜(광고로 받은 좋아요 수, 광고를 보고 "받은 관심"을 연 날짜), 글린트 프리미엄 구독 정보(스토어, 상품 ID와 요금제, 구매 토큰 또는 거래 ID, 만료일, 자동 갱신 여부, 구독 상태)와 구독 기록(시작, 갱신, 취소, 재개, 환불, 종료와 그 시각, 국가)</td><td>앱 이용, Google Play 결제</td><td>좋아요 한도와 "받은 관심" 열람, 구독 확인, 환불·문의 대응, 매출 통계(집계). 카드 번호 같은 결제 수단 정보는 받지 않습니다</td></tr>
   <tr><td>본인인증 결과: 생년월일, 성별, 연계정보(CI)를 복원할 수 없게 변환한 값 <b>(한국 회원 대상, 준비 중)</b></td><td>NHN KCP 휴대폰 본인인증을 마친 경우. 아직 시작하지 않았으며, 시작하기 전에 이 방침과 앱에서 알립니다</td><td>만 19세 이상 확인, 한 사람 한 계정. 본인인증을 마치면 직접 입력한 생년월일과 성별을 본인인증 결과로 바꿉니다. 이름과 원래 CI는 보관하지 않습니다</td></tr>
   <tr><td>문자 인증 요청 기록(복원할 수 없게 변환한 휴대폰 번호, 국가, 시각)</td><td>앱 이용</td><td>인증 문자 남용 방지(하루 횟수 제한)</td></tr>
 </table></div>
 <p><b>민감정보(종교):</b> 종교는 「개인정보 보호법」의 민감정보이자 GDPR·영국 GDPR의 특별 범주 정보입니다. 회원이 종교를 고르고 그 옆의 동의 칸에 체크한 경우에만 별도 동의로 보고 저장하며, 동의 없이는 서버가 저장을 거부합니다. 고르지 않거나 "밝히고 싶지 않아요"를 골라도 앱 이용에 아무 제한이 없습니다. 프로필 탭 → "프로필 수정" → "종교 지우기"로 언제든 지울 수 있고, 지우면 동의도 철회되어 바로 파기됩니다. 종교는 프로필 표시와 종교 검색 필터(종교를 공개한 회원만 찾아짐)에만 쓰며, 운영자는 이를 따로 분석하거나 광고·다른 목적에 쓰지 않습니다.</p>
 <p><b>민감할 수 있는 정보:</b> 성별과 만나고 싶은 상대는 성적 지향을 짐작하게 할 수 있습니다. 이 정보는 추천과 검색에만 쓰고, 운영자는 이를 따로 분석하거나 다른 목적으로 쓰지 않습니다.</p>
+<p><b>통계:</b> 운영자는 서비스를 운영하고 개선하기 위해 가입, 이용, 매칭, 구독, 신고 수를 매일 한 번 하루 단위로 집계해 봅니다. 집계에는 나라와 성별 단위의 수치만 남고, 5명 미만이 해당하는 수치는 보여 주지 않으며, 채팅 내용과 종교는 쓰지 않습니다. 지역별 회원 분포와 위치를 허용한 회원의 대략적인 위치로 10km 안의 활동 회원 수 평균을 계산하지만, 개인의 위치나 이동은 따로 남기지 않습니다. 통계는 운영자만 보며 외부에 제공하지 않습니다.</p>
 <p><b>휴대폰 안에서만 처리하는 정보:</b> 영상 통화의 배경 흐림과 프로필 사진의 얼굴 확인은 Google ML Kit으로 휴대폰 안에서 처리하며 영상이나 사진이 이를 위해 밖으로 나가지 않습니다. 얼굴 확인은 얼굴이 있는지만 보고 결과(예/아니오)만 저장하며, 얼굴 특징이나 생체 정보는 만들거나 저장하지 않습니다. 나라를 미리 고르기 위해 읽는 통신망·유심 국가 코드는 회원이 확인한 나라만 저장합니다.</p>
 <p><b>자동으로 생기는 정보:</b> 서버에 접속할 때 IP 주소와 접속 시각 같은 기록이 보안과 장애 대응을 위해 서비스 제공업체의 시스템에 일시적으로 남을 수 있습니다.</p>
 
@@ -134,6 +136,8 @@
   <li><b>신고 기록</b>(신고 시점의 대화 사본과 신고된 사진 포함)은 운영자가 처리한 날부터 <b>1년</b> 동안 보관한 뒤 지웁니다. 신고된 사람이 계정을 지워도 이 기간 동안은 남습니다.</li>
   <li><b>이용 제한:</b> 영구 정지된 사람의 휴대폰 번호는 복원할 수 없게 변환한 값으로 정지가 유지되는 동안 보관해 다시 가입하지 못하게 합니다. 최소 나이가 되지 않아 가입하지 못한 번호도 같은 방식으로 그 나이가 될 때까지 보관합니다.</li>
   <li><b>문자 인증 요청 기록</b>은 30일 뒤 지웁니다.</li>
+  <li><b>앱을 이용한 날짜</b>는 <b>400일</b> 뒤 지우고, 계정을 삭제하면 계정과 함께 지웁니다.</li>
+  <li><b>구독 기록</b>은 계정이 있는 동안 보관하고, 계정을 삭제하면 회원과의 연결을 끊어 누구의 기록인지 알 수 없는 상태(나라, 상품, 시각)로만 매출 통계에 남깁니다.</li>
   <li>서버의 백업 사본은 서비스 제공업체의 백업 주기에 따라 순차적으로 지워지고, 접속 기록은 업체의 보관 기간이 지나면 자동으로 지워집니다.</li>
   <li>결제 기록은 결제를 처리한 Google Play와 App Store가 각자의 정책에 따라 보관합니다.</li>
   <li>전자 파일은 복구할 수 없는 방법으로 삭제합니다. 종이로 출력해 보관하는 정보는 없습니다.</li>
@@ -194,7 +198,7 @@
 
 <h2>11. 유럽·영국 회원을 위한 추가 안내</h2>
 <ul>
-  <li><b>처리 근거:</b> 계정, 프로필, 매칭, 채팅, 통화, 구독은 이용 계약의 이행. 회원 보호(휴대폰 인증, 신고, 이용 제한, 신고 기록과 나간 채팅의 보관)는 정당한 이익과 법적 의무. 연락처, 알림, 맞춤형 광고, 그리고 성적 지향을 짐작하게 할 수 있는 정보는 회원의 동의(앱에서 직접 입력·허락하는 것)에 근거합니다. 종교는 GDPR 제9조 제2항 (a)의 명시적 동의(종교 옆 동의 칸 체크)에 근거합니다. 동의는 언제든 거둘 수 있습니다.</li>
+  <li><b>처리 근거:</b> 계정, 프로필, 매칭, 채팅, 통화, 구독은 이용 계약의 이행. 회원 보호(휴대폰 인증, 신고, 이용 제한, 신고 기록과 나간 채팅의 보관)는 정당한 이익과 법적 의무. 서비스 개선을 위한 통계(이용 날짜와 구독 기록의 집계)는 정당한 이익. 연락처, 알림, 맞춤형 광고, 그리고 성적 지향을 짐작하게 할 수 있는 정보는 회원의 동의(앱에서 직접 입력·허락하는 것)에 근거합니다. 종교는 GDPR 제9조 제2항 (a)의 명시적 동의(종교 옆 동의 칸 체크)에 근거합니다. 동의는 언제든 거둘 수 있습니다.</li>
   <li><b>권리:</b> 열람, 정정, 삭제, 처리 제한, 이의 제기, 이동(정보 사본 받기), 동의 철회. 아래 이메일로 요청해 주세요.</li>
   <li><b>불만 제기:</b> 거주 국가의 감독기관(예: 아일랜드 Data Protection Commission, 영국 ICO)에 불만을 제기할 수 있습니다.</li>
   <li>자동화된 결정만으로 법적 효과가 생기는 처리는 하지 않습니다. 신고에 따른 경고·정지는 운영자가 직접 판단합니다(경고 3번이면 7일 정지가 자동으로 걸리지만, 각 경고는 운영자가 정합니다).</li>
@@ -220,6 +224,7 @@
 <h2>14. 방침의 변경</h2>
 <p>이 방침이 바뀌면 시행 7일 전에(이용자에게 불리한 중요한 변경은 30일 전에) 이 페이지와 앱에서 알립니다.</p>
 <ul>
+  <li>2026년 12월 7일 개정: 서비스 개선을 위한 통계 추가(앱을 이용한 날짜를 400일 동안 보관, 구독의 시작·갱신·취소·환불 기록과 요금제, 5명 미만 수치는 보이지 않는 집계)</li>
   <li>2026년 12월 6일 개정: 글린트 Plus를 글린트 프리미엄으로 바꿈(무료 기간 삭제, 광고를 보고 "받은 관심"을 연 날짜와 구독 상태 추가)</li>
   <li>2026년 12월 6일 개정: 휴대폰 번호 인증을 모든 나라에서 Google의 Firebase Authentication으로 하도록 변경(Twilio 삭제), 한국 회원 본인인증(NHN KCP, 준비 중) 안내 추가</li>
   <li>2026년 12월 6일 개정: 선택 항목으로 휴대폰의 대략적인 위치(약 1km 단위) 추가, 거리 검색과 "내 거리 표시", 주간 알림의 앱 내 설정 삭제(휴대폰 알림 설정으로 관리)</li>
@@ -262,17 +267,19 @@
   <li><b>Verification selfie</b> (optional), taken live with the front camera in the app when you choose: checking that your photos are you, for the blue Verified badge. Only we see it, and we compare it with your photos by eye; no face recognition or biometric data is extracted. Without a selfie you can still sign up, like and chat.</li>
   <li><b>Search filters</b> (age, places, other countries) and app language: picks and search. Filters for a single search (name, purpose, gender, online, religion) are never saved.</li>
   <li><b>Likes, passes, cancelled likes, matches, who was shown to you on Home</b> (deleted after 30 days), <b>likes used today, last active time</b>: matching, the order of Home (mixing in new and less-seen members), daily limits and online status (others see only whether you're online).</li>
+  <li><b>Days you used the app</b> (one per day, Korea time), noted when you open the app: statistics to run and improve the service (active members, how many come back after signing up), looked at only in totals, never per person.</li>
   <li><b>Chat messages</b> (text and photos), read checks, and the original of a message its sender deleted: the conversation. The original of a deleted message is used only to check reports; nobody can open it.</li>
   <li><b>Call records</b> (voice or video, start and end time, length, outcome) and call connection data: connecting calls and showing call lines in the chat. Call audio and video are never recorded or stored.</li>
   <li><b>Phone numbers from your contacts, as one-way hashes</b>, only if you turn on "Avoid people I know" and allow contacts access: so you and the people in your contacts don't see each other (even if only one of you has the other saved, and including people who join later). Your contact list and the raw numbers never leave your phone; only the hashes are kept on our server, used for nothing else and never shown to other members. They are replaced with your phone's current contacts each time you open the app.</li>
   <li><b>Reports</b> (reason, note and a copy of the last 200 messages of the chat at report time, deleted ones included), <b>warnings and suspensions</b>: keeping members safe and reviewing reports.</li>
   <li><b>Push token</b> (Firebase Cloud Messaging): notifications for likes, matches, messages and calls, and the weekly reminder. Notifications never include names or message text.</li>
   <li><b>Your phone's time zone</b> (the offset from UTC, for example +9 hours, sent when you open the app) and when the weekly reminder was last sent: one reminder around 7pm on Friday in your local time, only if you haven't opened the app that week. A time zone alone doesn't reveal where you are.</li>
-  <li><b>Plan and Glint Premium subscription</b> (likes earned from ads, days you opened "Liked you" with an ad; store, product ID, purchase token or transaction ID, expiry, auto-renew, subscription state): likes limits and "Liked you", checking your subscription, refunds and support. We never receive card or other payment details.</li>
+  <li><b>Plan and Glint Premium subscription</b> (likes earned from ads, days you opened "Liked you" with an ad; store, product ID and plan, purchase token or transaction ID, expiry, auto-renew, subscription state) and <b>subscription history</b> (start, renewal, cancellation, resumption, refund and end, with time and country): likes limits and "Liked you", checking your subscription, refunds and support, and revenue statistics (totals only). We never receive card or other payment details.</li>
   <li><b>Identity check result (for Korean users, coming soon):</b> birth date, gender and a one-way hash of the Korean connecting information (CI), only if you complete the NHN KCP phone identity check. It hasn't started yet, and we'll announce it here and in the app first. Used to confirm you're 19 or older and to keep one account per person; it replaces the birth date and gender you typed in. Your name and the raw CI are not kept.</li>
   <li><b>SMS request log</b> (hashed phone number, country, time): preventing SMS abuse (daily limits).</li>
   <li><b>Religion (sensitive data):</b> religion is special category data under the GDPR and UK GDPR and sensitive information under Korea's Personal Information Protection Act. We save it only when you pick it and tick the consent box next to it (separate, explicit consent); without that, the server refuses to store it. Not sharing it, or choosing "Prefer not to say", limits nothing in the app. Remove it any time in Profile → "Edit profile" → "Remove my religion"; that withdraws your consent and deletes it at once. It is used only on your profile and for the religion filter, never analysed, never used for ads or anything else.</li>
   <li><b>Possibly sensitive data:</b> your gender and who you're looking for may reveal your sexual orientation. They are used only for picks and search, and we never analyse them or use them for anything else.</li>
+  <li><b>Statistics:</b> to run and improve the service we count sign-ups, use, matches, subscriptions and reports once a day, per day. Only totals per country and gender are kept, any number covering fewer than 5 people is not shown, and chat content and religion are never used. We also work out, per area, the average number of active members within 10 km, from the approximate location of members who allowed it; no one's location or movements are kept for this. Only we see these statistics, and we don't share them.</li>
   <li><b>On your phone only:</b> background blur in video calls and the face check on profile photos run on the phone with Google ML Kit; no video or photo leaves the phone for them. The face check only looks for a face and saves yes or no; no facial features or biometric data are created or stored. Of the network or SIM country code read to preset your country, only the country you confirm is saved.</li>
   <li><b>Connection logs</b> (such as IP address and time) may be kept briefly by our service providers for security and troubleshooting.</li>
 </ul>
@@ -290,6 +297,8 @@
   <li><b>Reports</b> (with the chat copy and reported photos) are kept for <b>1 year</b> after we handle them, even if the reported person deletes their account.</li>
   <li><b>Bans:</b> a banned person's phone number is kept as a one-way hash for as long as the ban lasts, so they can't rejoin. A number that was under the minimum age at sign-up is kept the same way until it reaches that age.</li>
   <li><b>SMS request logs</b> are deleted after 30 days.</li>
+  <li><b>Days you used the app</b> are deleted after <b>400 days</b>, or with your account.</li>
+  <li><b>Subscription history</b> is kept while you have an account; when you delete it, the link to you is removed and only an anonymous record (country, product, time) stays for revenue statistics.</li>
   <li>Backup copies are removed on the provider's backup cycle; connection logs expire under the provider's retention.</li>
   <li>Payment records are kept by Google Play and the App Store under their own policies.</li>
 </ul>
@@ -334,7 +343,7 @@
 
 <h2>EEA and UK members</h2>
 <ul>
-  <li>Legal bases: performing our contract with you (account, profile, matching, chat, calls, subscription); legitimate interests and legal obligations (phone verification, reports, restrictions, keeping reports and left chats for the periods above); your consent, given by entering or allowing it in the app (contacts, notifications, personalized ads, and data that may reveal your sexual orientation); your explicit consent under Article 9(2)(a) GDPR for religion (the consent box next to it). You can withdraw consent at any time.</li>
+  <li>Legal bases: performing our contract with you (account, profile, matching, chat, calls, subscription); legitimate interests and legal obligations (phone verification, reports, restrictions, keeping reports and left chats for the periods above); legitimate interests (statistics from days of use and subscription history, to run and improve the service); your consent, given by entering or allowing it in the app (contacts, notifications, personalized ads, and data that may reveal your sexual orientation); your explicit consent under Article 9(2)(a) GDPR for religion (the consent box next to it). You can withdraw consent at any time.</li>
   <li>Rights: access, rectification, erasure, restriction, objection, portability (a copy of your data) and withdrawing consent. Email us to use them.</li>
   <li>Complaints: you can complain to your local supervisory authority, for example the Data Protection Commission in Ireland or the ICO in the UK.</li>
   <li>No decision with legal effect is made solely by automated means. Warnings and suspensions after reports are decided by us (three warnings trigger an automatic 7-day suspension, but each warning is our decision).</li>
@@ -352,6 +361,7 @@
 <h2>Changes</h2>
 <p>We announce changes on this page and in the app 7 days before they take effect (30 days for important changes against your interest).</p>
 <ul>
+  <li>Updated December 7, 2026: statistics to improve the service added (days you used the app, kept 400 days; subscription start, renewal, cancellation and refund history with the plan; totals only, numbers under 5 people never shown)</li>
   <li>Updated December 6, 2026: Glint Plus became Glint Premium (no more free period; the days you opened Liked you with an ad and the subscription state added)</li>
   <li>Updated December 6, 2026: phone numbers are now verified through Google's Firebase Authentication in every country (Twilio removed); the identity check for Korean users (NHN KCP, coming soon) described</li>
   <li>Updated December 6, 2026: your phone's approximate location (about 1 km, optional) added, with the distance filter and "Show my distance"; the in-app weekly reminder switch removed (use your phone's notification settings)</li>
