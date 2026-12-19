@@ -38,7 +38,8 @@
   header { border-bottom: 1px solid var(--line); }
   header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
   .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 19px; letter-spacing: 0.14em; text-transform: uppercase; }
-  .brand .logo { width: 40px; height: 40px; flex: none; border-radius: 10px; border: 1px solid var(--line); }
+  .brand .logo { width: 94px; height: 40px; flex: none; }
+  @media (prefers-color-scheme: dark) { .brand .logo { filter: invert(1); } }
   .lang button {
     background: none; border: 1px solid var(--line); color: var(--muted);
     padding: 4px 10px; border-radius: 6px; font: inherit; font-size: 14px; cursor: pointer;
@@ -80,7 +81,7 @@
 <header>
   <div class="wrap">
     <div class="brand">
-    <img class="logo" src="assets/birch-mark.png" alt="" width="40" height="40">
+    <img class="logo" src="assets/birch-logo-wide.png" alt="" width="94" height="40">
       <span data-lang="en">Birch</span><span data-lang="ko">자작나무</span>
     </div>
     <div class="lang" role="group" aria-label="Language">
