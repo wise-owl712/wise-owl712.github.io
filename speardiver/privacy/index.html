@@ -35,7 +35,9 @@
   .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
   header { border-bottom: 1px solid var(--line); }
   header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
-  .brand { font-weight: 700; font-size: 17px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); text-decoration: none; }
+  .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); text-decoration: none; }
+  .brand .logo { width: 80px; height: 34px; flex: none; }
+  @media (prefers-color-scheme: dark) { .brand .logo { filter: invert(1); } }
   .lang button {
     background: none; border: 1px solid var(--line); color: var(--muted);
     padding: 4px 10px; border-radius: 6px; font: inherit; font-size: 14px; cursor: pointer;
@@ -63,7 +65,7 @@
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="../../"><span data-lang="en">Birch</span><span data-lang="ko">자작나무</span></a>
+    <a class="brand" href="../../"><img class="logo" src="../../assets/birch-logo-wide.png" alt="" width="80" height="34"><span data-lang="en">Birch</span><span data-lang="ko">자작나무</span></a>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-set="en">EN</button>
       <button type="button" data-set="ko">한국어</button>
